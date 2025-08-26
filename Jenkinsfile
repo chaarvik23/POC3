@@ -7,7 +7,7 @@ pipeline {
 
     stages {
         stage('Checkout') {
-            teps {
+            steps {
                 // Clone the repository from GitHub
                 git branch: 'main', url: 'https://github.com/chaarvik23/POC3.git'
             }
