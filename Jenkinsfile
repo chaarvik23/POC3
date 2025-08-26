@@ -7,8 +7,9 @@ pipeline {
 
     stages {
         stage('Checkout') {
-            steps {
-                git 'https://github.com/chaarvik23/POC3.git' // Replace with your actual GitHub repo
+            teps {
+                // Clone the repository from GitHub
+                git branch: 'main', url: 'https://github.com/chaarvik23/POC3.git'
             }
         }
 
